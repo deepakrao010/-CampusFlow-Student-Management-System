@@ -1,0 +1,164 @@
+# CampusFlow – Student Management System
+
+## Project Overview
+
+CampusFlow is a full-stack web-based Student Management System designed to simplify and organize college administration. It provides a centralized dashboard to manage student records, attendance, examinations, classrooms, notices, results, and other academic activities.
+
+## Technologies Used
+
+### Frontend
+
+- React.js
+- JavaScript
+- HTML
+- CSS3
+- Axios
+- Lucide React Icons
+
+### Backend
+
+- Node.js
+- Express.js
+- REST API
+
+### Database
+
+- MySQL
+
+## Features
+
+- Dashboard Overview
+- Student Management (Add, View, Edit, Delete)
+- Student Search
+- Attendance Management
+- Branch and Department Filters
+- Date-wise Attendance Tracking
+- Present, Absent, and Late Status
+- Exam Date Management
+- Classroom Management
+- Notice Board
+- Messages
+- Results Management
+- Notifications
+- Settings
+- MySQL Database Integration
+- Responsive User Interface
+
+## Project Structure
+
+```text
+FullStackStudentManagement/
+│
+├── backend/
+│   ├── database/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   └── routes/
+│   ├── server.js
+│   ├── package.json
+│   └── .env.example
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   └── styles.css
+│   └── package.json
+│
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd FullStackStudentManagement
+```
+
+### 2. Database Setup
+
+- Install and start MySQL.
+- Create the database named `student_management_db`.
+- Import the SQL file from the backend database folder.
+- Configure the database connection details.
+
+### 3. Backend Setup
+
+```bash
+cd backend
+npm install
+```
+
+Configure the `.env` file with your database credentials.
+
+Example:
+
+```env
+PORT=5000
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=
+DB_NAME=student_management_db
+```
+
+Start the backend:
+
+```bash
+npm start
+```
+
+Backend URL:
+
+`http://localhost:5000`
+
+### 4. Frontend Setup
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+Frontend URL:
+
+`http://localhost:3000`
+
+## Application Modules
+
+| Module        | Description                           |
+| ------------- | ------------------------------------- |
+| Dashboard     | Overview of student and academic data |
+| Students      | Manage student records                |
+| Attendance    | Track daily student attendance        |
+| Exam Dates    | Manage examination schedules          |
+| Classrooms    | Manage classroom information          |
+| Notice Board  | Publish academic announcements        |
+| Messages      | Manage messages                       |
+| Results       | Manage student results                |
+| Notifications | Display system notifications          |
+| Settings      | Application settings                  |
+
+## Future Enhancements
+
+- Role-based authentication
+- Faculty management
+- Student login portal
+- Online deployment
+- Automated report generation
+- Advanced analytics
+
+## Author
+
+Deepak Rao R
+
+B.Tech Artificial Intelligence and Data Science
+
+## License
+
+This project is developed for educational and academic purposes.
