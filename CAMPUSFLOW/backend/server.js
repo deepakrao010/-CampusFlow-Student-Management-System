@@ -58,6 +58,8 @@ app.use((err, req, res, next) => {
 });
 
 async function startServer() {
+  console.log("DB_HOST received:", JSON.stringify(process.env.DB_HOST));
+  console.log("DB_PORT received:", process.env.DB_PORT);
   try {
     await testConnection();
 
