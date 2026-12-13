@@ -29,11 +29,13 @@ import {
 } from "lucide-react";
 import "./styles.css";
 
-const API = "http://localhost:5000/api/students";
-const NOTICE_API = "http://localhost:5000/api/notices";
-const EXAM_API = "http://localhost:5000/api/exams";
-const CLASSROOM_API = "http://localhost:5000/api/classrooms";
-const ATTENDANCE_API = "http://localhost:5000/api/attendance";
+const API = "https://campusflow-student-management-system-g8y3.onrender.com/api/students";
+const NOTICE_API = "https://campusflow-student-management-system-g8y3.onrender.com/api/notices";
+const EXAM_API = "https://campusflow-student-management-system-g8y3.onrender.com/api/exams";
+const CLASSROOM_API = "https://campusflow-student-management-system-g8y3.onrender.com/api/classrooms";
+const ATTENDANCE_API = "https://campusflow-student-management-system-g8y3.onrender.com/api/attendance";
+const RESULTS_API = "https://campusflow-student-management-system-g8y3.onrender.com/api/results";
+
 const BRANCH_OPTIONS = ["B.TECH", "B.E"];
 const DEPARTMENT_OPTIONS = ["AI&DS", "CSE", "IT", "FT", "Cyber", "AIML", "RA"];
 
